@@ -6,6 +6,7 @@
 	"rules": {
 		"no-descending-specificity": null,
 		"selector-class-pattern": null,
-		"selector-max-id": 1
+		"selector-max-id": 1,
+		"wikimedia/selector-class-prefix": null
 	}
 }
